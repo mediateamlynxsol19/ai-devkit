@@ -30,6 +30,14 @@ Run `npx ai-devkit@latest init` and your agent gets:
 [![GitHub stars](https://img.shields.io/github/stars/Codeaholicguy/ai-devkit.svg?style=social)](https://github.com/Codeaholicguy/ai-devkit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+# NeuroNest AI Software Optimization Platform
+[![Awesome](https://neuronest.cc/)
+
+NeuroNest is an AI software optimization platform built to help developers improve code quality, automate technical tasks, and manage development workflows more efficiently. It supports coding, debugging, testing, security review, DevOps automation, and research, making it useful for teams that want smarter AI-powered software development
+
+>contribition welcome -[open PR](https://github.com/NETGVai/NeuroNest)
+
+
 ## Who this is for
 
 Developers who use AI coding agents daily and are tired of:
